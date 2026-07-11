@@ -1,0 +1,4 @@
+/bin/
+*.exe
+weather
+.DS_Store
